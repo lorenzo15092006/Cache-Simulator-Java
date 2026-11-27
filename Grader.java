@@ -1,16 +1,3 @@
-/*
- * Automatic correction - Programming Project 2026-27, Dati e Algoritmi.
- *
- * Usage: put cacheSim.java in this folder (next to Grader.java and the tests/ folder), then
- *     javac Grader.java
- *     java Grader
- *
- * The grader:
- *  1. compiles cacheSim.java (javac cacheSim.java);
- *  2. runs java cacheSim on each small test, saving the output in outputs/, and compares it
- *     line by line with the expected output in tests/
- *  3. runs java cacheSim on the large test with k=10 and k=100000, each with a 1-minute cap
- */
 import java.io.*;
 import java.nio.file.*;
 import java.util.*;
