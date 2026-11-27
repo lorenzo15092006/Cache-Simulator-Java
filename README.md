@@ -8,7 +8,7 @@ CacheSim is an individual Java project developed for the Data Structures and Alg
 
 ## Core implementation ideas and data structures
 
-### General Structure
+### General structure
 
 I implemented the project by defining two separate classes (`LRU` and `HASH`) to simulate the respective cache eviction policies. This design allows the input file to be read only once—handling all potential exceptions that may occur—and applies both policies simultaneously to each index read, halving I/O times. Both classes simulate a physical cache using an `int[]` array and use `java.util.HashMap` to look up elements in the cache in $O(1)$ expected time. Furthermore, file reading is handled via a `BufferedReader` to avoid the performance overhead of a `Scanner`-based implementation. This architecture fully satisfies the $o(k)$ per-operation time complexity constraint required by the project specifications.
 
