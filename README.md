@@ -6,7 +6,7 @@ CacheSim is an individual Java project developed for the Data Structures and Alg
 
 ---
 
-## Core Implementation Ideas and Data Structures
+## Core implementation ideas and data structures
 
 ### General Structure
 
